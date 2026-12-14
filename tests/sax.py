@@ -1,6 +1,4 @@
 import numpy as np
-from numba import cuda
-
 import elementwise
 
 a = np.float32(3.0)

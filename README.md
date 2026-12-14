@@ -9,8 +9,6 @@ into the kernel with nvJitLink, so it is inlined and runs as if written directly
 
 ```python
 import numpy as np
-from numba import cuda
-
 import elementwise
 
 a = np.float32(3.0)
