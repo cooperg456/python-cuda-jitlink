@@ -1,4 +1,4 @@
-# numba-device-callbacks
+# python-cuda-jitlink
 
 Run a precompiled CUDA kernel with user specified device functions written in Python.
 
